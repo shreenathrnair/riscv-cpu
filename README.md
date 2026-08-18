@@ -35,3 +35,8 @@ make
 ```
 
 This assembles the test program and runs the simulation, ending with:
+
+---- Register check ----
+PASS: x1 addi (x1) = 5
+...
+ALL TESTS PASSED
